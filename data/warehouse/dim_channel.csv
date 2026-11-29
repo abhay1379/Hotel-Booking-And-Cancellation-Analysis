@@ -1,0 +1,15 @@
+channel_key,market_segment,distribution_channel,deposit_type
+1,Corporate,Corporate,No Deposit
+2,Corporate,Corporate,Refundable
+3,Complementary,Direct,No Deposit
+4,Complementary,Direct,Refundable
+5,Direct,Direct,No Deposit
+6,Direct,Direct,Refundable
+7,Groups,TA/TO,No Deposit
+8,Groups,TA/TO,Non Refund
+9,Groups,TA/TO,Refundable
+10,Offline TA/TO,TA/TO,No Deposit
+11,Offline TA/TO,TA/TO,Non Refund
+12,Offline TA/TO,TA/TO,Refundable
+13,Online TA,TA/TO,No Deposit
+14,Online TA,TA/TO,Refundable

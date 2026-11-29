@@ -1,0 +1,219 @@
+hotel,is_canceled,lead_time,arrival_date_year,arrival_date_month,arrival_date_week_number,arrival_date_day_of_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,meal,country,market_segment,distribution_channel,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,reserved_room_type,assigned_room_type,booking_changes,deposit_type,agent,company,days_in_waiting_list,customer_type,adr,required_car_parking_spaces,total_of_special_requests,reservation_status,reservation_status_date,is_missing_country,total_nights,total_guests,dq_reason
+City Hotel,1,102,2024,November,47,24,2,3,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,4,0,F,F,0,No Deposit,9,0,0,Transient,135.06,0,2,Canceled,2024-11-18,0,5,2,DUPLICATE_BOOKING
+City Hotel,1,17,2023,July,29,17,1,2,2,0,0,BB,BRA,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,1,0,0,Transient,140.46,0,0,Canceled,2023-07-03,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,1,32,2024,October,44,29,0,5,2,0,0,BB,PRT,Direct,Direct,0,0,0,D,D,1,No Deposit,0,0,0,Transient,148.9,0,0,Canceled,2024-10-09,0,5,2,DUPLICATE_BOOKING
+City Hotel,1,177,2024,November,46,13,1,1,3,0,0,BB,PRT,Groups,TA/TO,0,0,0,D,D,0,Non Refund,7,0,0,Transient,110.06,0,0,Canceled,2024-10-30,0,2,3,DUPLICATE_BOOKING
+City Hotel,1,120,2023,March,10,10,2,2,1,0,0,BB,IRL,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,128.27,0,0,Canceled,2023-02-02,0,4,1,DUPLICATE_BOOKING
+City Hotel,0,10,2025,June,26,28,1,1,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,123.15,0,1,Check-Out,2025-06-30,0,2,2,DUPLICATE_BOOKING
+Resort Hotel,0,20,2024,August,35,26,2,5,2,0,0,BB,PRT,Direct,Direct,0,0,0,D,D,0,No Deposit,0,0,0,Transient-Party,164.46,0,1,Check-Out,2024-09-02,0,7,2,DUPLICATE_BOOKING
+City Hotel,0,17,2024,November,48,26,2,3,2,0,0,BB,PRT,Direct,Direct,0,0,0,F,F,0,No Deposit,0,0,0,Transient,130.33,0,0,Check-Out,2024-12-01,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,51,2024,September,39,29,2,4,2,0,0,BB,GBR,Corporate,Corporate,0,0,0,E,E,0,No Deposit,0,219,0,Transient,134.84,0,0,Check-Out,2024-10-05,0,6,2,DUPLICATE_BOOKING
+City Hotel,1,9,2024,August,34,20,0,5,1,0,0,SC,PRT,Online TA,TA/TO,0,3,0,A,A,0,No Deposit,7,0,0,Transient-Party,142.55,0,0,Canceled,2024-07-30,0,5,1,DUPLICATE_BOOKING
+City Hotel,0,17,2024,July,30,24,1,5,1,0,0,BB,USA,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,9,0,0,Transient-Party,171.83,0,0,Check-Out,2024-07-30,0,6,1,DUPLICATE_BOOKING
+City Hotel,0,107,2025,July,27,2,1,0,1,0,0,FB,ITA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,147.35,0,2,Check-Out,2025-07-03,0,1,1,DUPLICATE_BOOKING
+City Hotel,1,370,2024,July,29,15,2,5,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,151.93,0,1,Canceled,2024-06-06,0,7,2,DUPLICATE_BOOKING
+City Hotel,0,26,2025,September,36,7,2,3,2,0,0,BB,CHE,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient-Party,175.65,0,0,Check-Out,2025-09-12,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,39,2024,February,6,5,2,1,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,114.77,0,1,Check-Out,2024-02-08,0,3,2,DUPLICATE_BOOKING
+City Hotel,1,274,2024,April,15,10,1,2,3,0,0,BB,CHE,Groups,TA/TO,1,0,4,D,D,1,Non Refund,1,0,0,Transient,135.59,0,0,Canceled,2024-03-24,0,3,3,DUPLICATE_BOOKING
+Resort Hotel,1,51,2024,June,24,15,2,1,2,1,0,SC,GBR,Groups,TA/TO,0,1,0,A,A,0,No Deposit,9,0,0,Transient,68.27,0,0,Canceled,2024-05-24,0,3,3,DUPLICATE_BOOKING
+City Hotel,0,26,2024,March,10,9,0,1,1,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,79.35,0,0,Check-Out,2024-03-10,0,1,1,DUPLICATE_BOOKING
+Resort Hotel,0,17,2023,August,32,12,1,3,2,0,0,BB,USA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,138.74,0,1,Check-Out,2023-08-16,0,4,2,DUPLICATE_BOOKING
+City Hotel,1,112,2024,April,14,4,0,2,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,9,0,0,Transient,164.85,0,0,Canceled,2024-03-04,0,2,2,DUPLICATE_BOOKING
+Resort Hotel,0,33,2023,February,6,11,1,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,1,0,0,Transient,87.51,0,1,Check-Out,2023-02-12,0,1,2,DUPLICATE_BOOKING
+City Hotel,0,27,2023,July,27,8,0,4,3,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,113.8,0,0,Check-Out,2023-07-12,0,4,3,DUPLICATE_BOOKING
+City Hotel,0,67,2024,February,9,26,0,4,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,C,C,0,No Deposit,9,0,0,Transient-Party,65.17,0,3,Check-Out,2024-03-01,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,61,2023,August,35,28,0,2,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,124.65,0,1,Check-Out,2023-08-30,0,2,2,DUPLICATE_BOOKING
+Resort Hotel,0,70,2023,August,31,4,0,3,2,0,0,HB,ESP,Online TA,TA/TO,0,0,0,A,D,1,No Deposit,7,0,0,Transient,171.22,0,0,Check-Out,2023-08-07,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,0,196,2025,April,17,27,0,5,2,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient-Party,65.5,0,0,Check-Out,2025-05-02,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,18,2025,April,16,16,1,2,2,0,0,BB,USA,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,67.76,0,2,Check-Out,2025-04-19,0,3,2,DUPLICATE_BOOKING
+City Hotel,1,218,2024,March,12,22,2,2,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,109.68,0,0,Canceled,2024-02-26,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,13,2025,July,28,12,2,3,2,0,0,BB,DEU,Corporate,Corporate,0,0,0,A,D,0,No Deposit,0,45,0,Transient,88.5,0,0,Check-Out,2025-07-17,0,5,2,DUPLICATE_BOOKING
+City Hotel,1,130,2025,April,15,9,2,1,2,2,0,BB,ITA,Offline TA/TO,TA/TO,0,0,0,A,A,2,Non Refund,14,0,0,Transient,104.5,0,0,No-Show,2025-04-09,0,3,4,DUPLICATE_BOOKING
+City Hotel,1,227,2024,July,31,31,2,2,2,0,0,HB,ITA,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,7,0,0,Transient,146.23,0,0,Canceled,2024-07-28,0,4,2,DUPLICATE_BOOKING
+Resort Hotel,1,305,2025,March,11,11,0,1,1,0,0,HB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,51.77,0,0,Canceled,2025-02-03,0,1,1,DUPLICATE_BOOKING
+City Hotel,1,132,2024,January,1,7,2,5,1,0,0,SC,BRA,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Contract,78.62,0,0,Canceled,2023-12-16,0,7,1,DUPLICATE_BOOKING
+City Hotel,0,14,2025,April,18,30,0,1,2,2,0,BB,PRT,Direct,Direct,0,0,0,A,A,1,No Deposit,0,0,0,Transient-Party,134.76,0,0,Check-Out,2025-05-01,0,1,4,DUPLICATE_BOOKING
+City Hotel,0,44,2023,September,35,1,0,3,2,0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,141.79,0,1,Check-Out,2023-09-04,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,6,2025,September,37,13,2,1,2,1,0,BB,GBR,Online TA,TA/TO,0,0,0,A,D,0,No Deposit,9,0,0,Transient,152.13,0,0,Check-Out,2025-09-16,0,3,3,DUPLICATE_BOOKING
+Resort Hotel,0,56,2023,September,37,14,0,1,2,0,0,BB,CHE,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,7,0,0,Transient,97.83,0,1,Check-Out,2023-09-15,0,1,2,DUPLICATE_BOOKING
+City Hotel,1,253,2023,March,9,4,0,1,1,0,0,BB,BRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,89.41,0,1,Canceled,2023-01-26,0,1,1,DUPLICATE_BOOKING
+Resort Hotel,1,57,2024,November,47,22,1,2,2,0,0,BB,BRA,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,1,0,0,Transient,126.59,0,3,Canceled,2024-10-31,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,143,2025,May,18,3,2,1,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,95.22,0,0,Check-Out,2025-05-06,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,30,2024,June,23,7,0,7,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,0,Refundable,14,0,0,Transient,128.43,0,1,Check-Out,2024-06-14,0,7,2,DUPLICATE_BOOKING
+City Hotel,0,38,2024,May,21,25,1,3,2,0,0,BB,ITA,Complementary,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,0.0,0,1,Check-Out,2024-05-29,0,4,2,DUPLICATE_BOOKING
+Resort Hotel,0,117,2023,September,37,17,0,1,2,0,0,BB,FRA,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,6,0,57,Transient,123.45,0,0,Check-Out,2023-09-18,0,1,2,DUPLICATE_BOOKING
+City Hotel,0,53,2024,August,32,10,4,1,2,0,0,FB,PRT,Online TA,TA/TO,1,0,6,E,E,0,No Deposit,7,0,0,Transient-Party,206.31,0,0,Check-Out,2024-08-15,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,7,2024,July,29,18,2,0,2,0,0,BB,PRT,Direct,Direct,0,0,0,D,D,1,No Deposit,0,0,0,Transient,181.16,0,1,Check-Out,2024-07-20,0,2,2,DUPLICATE_BOOKING
+City Hotel,1,246,2024,May,20,16,2,1,2,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,148.9,0,1,Canceled,2024-05-02,0,3,2,DUPLICATE_BOOKING
+City Hotel,1,66,2024,April,14,3,2,4,2,0,0,BB,PRT,Online TA,TA/TO,1,0,4,A,A,0,No Deposit,1,0,0,Transient,92.38,0,0,Canceled,2024-03-07,0,6,2,DUPLICATE_BOOKING
+City Hotel,0,155,2023,August,33,16,0,1,2,2,0,BB,USA,Online TA,TA/TO,0,0,0,E,E,0,No Deposit,14,0,0,Transient-Party,179.61,0,0,Check-Out,2023-08-17,0,1,4,DUPLICATE_BOOKING
+Resort Hotel,1,313,2024,December,1,31,4,5,2,0,0,HB,PRT,Groups,TA/TO,0,0,0,A,A,0,Non Refund,9,0,0,Transient,95.87,0,0,Canceled,2024-12-11,0,9,2,DUPLICATE_BOOKING
+City Hotel,0,6,2024,January,2,13,2,1,1,0,0,BB,IRL,Complementary,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,0.0,0,0,Check-Out,2024-01-16,0,3,1,DUPLICATE_BOOKING
+City Hotel,1,143,2025,February,6,9,1,7,2,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,Non Refund,9,0,0,Transient,95.36,0,0,Canceled,2024-12-29,0,8,2,DUPLICATE_BOOKING
+City Hotel,0,71,2023,February,6,9,2,1,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient-Party,62.79,0,1,Check-Out,2023-02-12,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,0,67,2023,October,43,29,0,3,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,D,A,0,No Deposit,1,0,0,Transient,146.78,1,1,Check-Out,2023-11-01,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,0,32,2025,July,30,27,1,2,2,0,0,BB,BRA,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,7,0,0,Transient,132.95,0,0,Check-Out,2025-07-30,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,9,2025,October,43,20,1,4,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,84.36,0,1,Check-Out,2025-10-25,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,58,2023,July,29,18,1,4,2,0,0,BB,PRT,Direct,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,123.53,0,3,Check-Out,2023-07-23,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,75,2024,June,24,15,0,3,2,2,0,SC,FRA,Direct,Direct,0,0,0,D,D,0,No Deposit,0,0,0,Transient,119.91,0,0,Check-Out,2024-06-18,0,3,4,DUPLICATE_BOOKING
+City Hotel,0,137,2025,August,35,31,1,4,3,0,0,BB,FRA,Groups,TA/TO,0,0,0,G,D,1,No Deposit,240,0,0,Transient-Party,148.8,0,0,Check-Out,2025-09-05,0,5,3,DUPLICATE_BOOKING
+Resort Hotel,0,136,2024,April,17,23,2,1,2,0,0,BB,IRL,Groups,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Contract,40.08,0,3,Check-Out,2024-04-26,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,0,56,2024,November,47,22,1,4,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,D,A,0,No Deposit,14,0,0,Transient,112.61,0,0,Check-Out,2024-11-27,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,0,90,2025,April,14,2,2,4,1,0,0,BB,NLD,Offline TA/TO,TA/TO,0,0,0,F,F,0,No Deposit,9,0,0,Transient,141.52,0,1,Check-Out,2025-04-08,0,6,1,DUPLICATE_BOOKING
+City Hotel,0,40,2025,June,26,23,0,2,2,0,0,HB,USA,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,7,0,0,Transient,134.06,0,1,Check-Out,2025-06-25,0,2,2,DUPLICATE_BOOKING
+City Hotel,0,145,2024,July,29,17,0,1,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,E,E,0,No Deposit,14,0,0,Transient,174.95,0,2,Check-Out,2024-07-18,0,1,2,DUPLICATE_BOOKING
+City Hotel,1,12,2024,July,27,3,1,4,2,0,0,BB,DEU,Direct,Direct,0,0,0,D,D,0,No Deposit,0,0,0,Transient,128.02,0,0,Canceled,2024-05-25,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,1,265,2025,May,21,22,0,3,1,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,Non Refund,14,0,0,Transient,100.02,0,0,Canceled,2025-05-12,0,3,1,DUPLICATE_BOOKING
+City Hotel,0,56,2025,February,9,25,0,4,2,1,0,BB,ESP,Online TA,TA/TO,0,0,0,G,G,0,No Deposit,1,0,0,Transient-Party,118.9,0,0,Check-Out,2025-03-01,0,4,3,DUPLICATE_BOOKING
+City Hotel,0,216,2024,November,48,27,2,2,2,0,0,BB,FRA,Groups,TA/TO,0,0,0,F,A,0,No Deposit,240,0,0,Transient-Party,91.91,0,1,Check-Out,2024-12-01,0,4,2,DUPLICATE_BOOKING
+City Hotel,1,53,2025,November,48,30,0,4,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,96.89,0,0,Canceled,2025-11-05,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,36,2023,July,28,12,0,3,2,0,0,HB,GBR,Direct,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,131.33,0,1,Check-Out,2023-07-15,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,24,2024,November,47,21,1,3,1,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,112.52,0,0,Check-Out,2024-11-25,0,4,1,DUPLICATE_BOOKING
+Resort Hotel,0,99,2024,April,17,24,0,7,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,88.88,1,1,Check-Out,2024-05-01,0,7,2,DUPLICATE_BOOKING
+City Hotel,0,24,2025,September,36,5,4,2,2,0,0,BB,ITA,Corporate,Corporate,0,0,0,A,A,3,No Deposit,0,45,0,Transient,85.68,0,0,Check-Out,2025-09-11,0,6,2,DUPLICATE_BOOKING
+City Hotel,0,27,2025,May,20,17,0,4,2,1,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,14,0,0,Transient,149.4,0,3,Check-Out,2025-05-21,0,4,3,DUPLICATE_BOOKING
+Resort Hotel,0,54,2024,June,26,25,2,4,2,1,0,BB,CHE,Direct,Direct,0,2,0,A,A,2,No Deposit,0,0,26,Transient-Party,93.55,1,1,Check-Out,2024-07-01,0,6,3,DUPLICATE_BOOKING
+City Hotel,1,144,2023,May,21,28,0,1,1,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,D,D,0,Non Refund,240,0,0,Transient-Party,124.99,0,0,Canceled,2023-05-11,0,1,1,DUPLICATE_BOOKING
+City Hotel,1,178,2024,May,20,14,1,3,2,0,0,SC,PRT,Groups,TA/TO,0,0,0,A,A,0,Non Refund,7,0,0,Transient,112.71,0,1,Canceled,2024-04-14,0,4,2,DUPLICATE_BOOKING
+City Hotel,1,105,2024,May,21,24,0,2,1,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient-Party,103.63,0,0,Canceled,2024-04-21,0,2,1,DUPLICATE_BOOKING
+City Hotel,0,289,2025,April,17,24,0,1,2,0,0,BB,BRA,Groups,TA/TO,0,0,0,D,D,0,Non Refund,14,0,0,Transient-Party,101.2,0,2,Check-Out,2025-04-25,0,1,2,DUPLICATE_BOOKING
+Resort Hotel,0,106,2025,February,9,26,1,1,2,0,0,BB,GBR,Offline TA/TO,TA/TO,0,0,0,A,A,1,No Deposit,240,0,0,Transient-Party,55.41,0,0,Check-Out,2025-02-28,0,2,2,DUPLICATE_BOOKING
+City Hotel,1,88,2023,October,40,5,2,1,1,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient-Party,77.61,0,0,Canceled,2023-09-02,0,3,1,DUPLICATE_BOOKING
+City Hotel,0,26,2025,December,51,21,0,1,2,0,0,HB,PRT,Corporate,Corporate,0,0,0,A,A,2,No Deposit,0,153,0,Transient,54.08,0,0,Check-Out,2025-12-22,0,1,2,DUPLICATE_BOOKING
+Resort Hotel,0,114,2025,June,26,26,2,3,2,0,0,HB,FRA,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,86.62,0,0,Check-Out,2025-07-01,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,0,74,2024,April,14,3,1,1,2,0,0,BB,BRA,Offline TA/TO,TA/TO,0,0,0,E,E,0,No Deposit,240,0,0,Transient,108.82,1,0,Check-Out,2024-04-05,0,2,2,DUPLICATE_BOOKING
+City Hotel,0,99,2025,July,30,27,0,3,2,0,0,BB,PRT,Online TA,TA/TO,0,3,0,A,A,0,No Deposit,14,0,0,Transient,122.63,0,2,Check-Out,2025-07-30,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,55,2025,May,20,16,0,2,2,0,1,SC,GBR,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,118.13,0,1,Check-Out,2025-05-18,0,2,3,DUPLICATE_BOOKING
+Resort Hotel,0,98,2025,August,34,18,0,3,1,0,0,BB,ITA,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,240,0,0,Transient,109.26,1,2,Check-Out,2025-08-21,0,3,1,DUPLICATE_BOOKING
+City Hotel,1,49,2024,March,11,15,0,4,2,1,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,121.3,0,3,Canceled,2024-01-31,0,4,3,DUPLICATE_BOOKING
+Resort Hotel,1,25,2024,March,10,7,0,3,1,0,0,FB,FRA,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,6,0,0,Transient-Party,150.25,0,0,Canceled,2024-02-02,0,3,1,DUPLICATE_BOOKING
+City Hotel,1,62,2024,May,20,16,1,5,2,2,0,BB,GBR,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,14,0,0,Transient,143.34,0,2,Canceled,2024-05-05,0,6,4,DUPLICATE_BOOKING
+City Hotel,1,88,2025,December,51,17,3,2,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,9,0,0,Transient,126.99,0,0,Canceled,2025-12-09,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,0,13,2024,August,35,26,2,2,2,0,0,BB,GBR,Direct,Direct,0,0,0,A,A,3,No Deposit,0,0,0,Transient-Party,146.84,0,2,Check-Out,2024-08-30,0,4,2,DUPLICATE_BOOKING
+City Hotel,1,264,2023,September,39,26,1,0,1,0,0,SC,DEU,Groups,TA/TO,0,0,0,C,C,1,Non Refund,1,0,0,Transient,83.38,0,0,Canceled,2023-09-08,0,1,1,DUPLICATE_BOOKING
+City Hotel,1,146,2023,March,12,24,2,1,2,0,0,HB,ITA,Online TA,TA/TO,0,0,0,A,D,3,No Deposit,14,0,0,Transient,57.18,0,0,Canceled,2023-02-23,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,138,2025,November,46,10,2,0,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient-Party,49.22,0,1,Check-Out,2025-11-12,0,2,2,DUPLICATE_BOOKING
+City Hotel,1,124,2025,February,9,24,1,4,2,0,0,BB,IRL,Online TA,TA/TO,0,1,0,A,A,0,No Deposit,1,0,0,Transient,69.35,0,0,Canceled,2025-02-06,0,5,2,DUPLICATE_BOOKING
+City Hotel,0,125,2023,January,1,6,1,1,1,2,0,BB,GBR,Offline TA/TO,TA/TO,0,0,0,A,A,0,Non Refund,7,0,0,Transient,30.58,0,0,Check-Out,2023-01-08,0,2,3,DUPLICATE_BOOKING
+City Hotel,1,12,2024,May,21,25,2,4,2,0,0,HB,GBR,Complementary,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,0.0,0,0,Canceled,2024-05-07,0,6,2,DUPLICATE_BOOKING
+Resort Hotel,0,125,2023,August,32,11,2,1,1,0,0,HB,GBR,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,135.89,0,0,Check-Out,2023-08-14,0,3,1,DUPLICATE_BOOKING
+City Hotel,0,76,2025,September,39,27,0,2,1,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,1,0,18,Transient,134.71,0,0,Check-Out,2025-09-29,0,2,1,DUPLICATE_BOOKING
+City Hotel,1,290,2025,October,43,22,1,2,3,0,0,HB,PRT,Groups,TA/TO,0,0,0,G,G,0,No Deposit,9,0,0,Transient,118.26,0,1,Canceled,2025-09-24,0,3,3,DUPLICATE_BOOKING
+City Hotel,1,152,2023,November,44,3,0,2,3,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,94.35,0,1,Canceled,2023-10-17,0,2,3,DUPLICATE_BOOKING
+Resort Hotel,0,136,2025,March,9,2,0,2,2,0,0,BB,GBR,Online TA,TA/TO,0,0,0,G,A,0,No Deposit,6,0,0,Transient,103.15,0,3,Check-Out,2025-03-04,0,2,2,DUPLICATE_BOOKING
+City Hotel,1,214,2025,June,26,26,2,3,2,1,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,135.58,0,0,Canceled,2025-06-06,0,5,3,DUPLICATE_BOOKING
+Resort Hotel,0,25,2024,August,31,2,0,2,1,0,0,BB,GBR,Complementary,Direct,0,0,0,D,D,0,No Deposit,0,0,0,Transient,0.0,1,0,Check-Out,2024-08-04,0,2,1,DUPLICATE_BOOKING
+City Hotel,0,52,2023,August,35,28,0,4,2,0,0,BB,FRA,Offline TA/TO,TA/TO,0,0,0,G,G,0,No Deposit,9,0,0,Transient-Party,174.23,0,1,Check-Out,2023-09-01,0,4,2,DUPLICATE_BOOKING
+Resort Hotel,0,109,2024,February,9,28,2,1,1,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,75.36,0,0,Check-Out,2024-03-02,0,3,1,DUPLICATE_BOOKING
+Resort Hotel,0,47,2025,December,52,25,0,2,4,0,0,BB,PRT,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,14,0,0,Transient,122.58,1,1,Check-Out,2025-12-27,0,2,4,DUPLICATE_BOOKING
+City Hotel,1,14,2024,February,8,25,1,1,2,0,0,BB,ITA,Offline TA/TO,TA/TO,0,0,0,F,F,2,No Deposit,9,0,0,Transient,116.71,0,1,Canceled,2024-01-13,0,2,2,DUPLICATE_BOOKING
+Resort Hotel,1,168,2024,September,36,7,0,2,1,0,0,HB,PRT,Online TA,TA/TO,0,0,0,G,G,0,No Deposit,14,0,0,Transient,123.71,0,0,Canceled,2024-08-08,0,2,1,DUPLICATE_BOOKING
+City Hotel,0,89,2025,March,10,9,2,1,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,67.13,0,1,Check-Out,2025-03-12,0,3,2,DUPLICATE_BOOKING
+City Hotel,1,32,2024,July,30,24,2,4,3,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Contract,139.03,0,0,Canceled,2024-07-02,0,6,3,DUPLICATE_BOOKING
+City Hotel,1,276,2025,April,18,29,2,3,2,0,0,BB,ITA,Groups,TA/TO,0,0,0,A,A,1,No Deposit,240,0,0,Transient,98.48,0,0,Canceled,2025-04-17,0,5,2,DUPLICATE_BOOKING
+City Hotel,1,188,2025,August,32,5,2,1,2,0,0,BB,ESP,Groups,TA/TO,0,1,0,A,D,0,Non Refund,14,0,0,Transient,139.73,0,0,Canceled,2025-06-23,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,1,2023,February,6,8,1,3,2,0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,0,219,0,Transient,60.73,0,0,Check-Out,2023-02-12,0,4,2,DUPLICATE_BOOKING
+Resort Hotel,0,36,2024,August,34,22,0,4,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,240,0,31,Transient,199.09,0,1,Check-Out,2024-08-26,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,54,2025,December,1,29,2,4,2,0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,1,No Deposit,0,219,0,Group,72.41,0,3,Check-Out,2026-01-04,0,6,2,DUPLICATE_BOOKING
+City Hotel,1,92,2023,October,40,8,2,3,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,90.64,0,0,Canceled,2023-09-27,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,0,192,2023,May,20,21,2,4,2,0,0,BB,ITA,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,240,0,0,Group,150.29,0,0,Check-Out,2023-05-27,0,6,2,DUPLICATE_BOOKING
+City Hotel,0,172,2023,July,28,15,0,7,2,0,0,BB,IRL,Direct,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient-Party,136.52,0,0,Check-Out,2023-07-22,0,7,2,DUPLICATE_BOOKING
+City Hotel,0,46,2024,May,20,15,0,3,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,132.61,0,2,Check-Out,2024-05-18,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,0,84,2023,April,16,20,0,2,4,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,Refundable,6,0,0,Transient,33.31,1,1,Check-Out,2023-04-22,0,2,4,DUPLICATE_BOOKING
+Resort Hotel,0,65,2023,June,24,16,0,1,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,7,0,0,Transient,110.9,0,0,Check-Out,2023-06-17,0,1,2,DUPLICATE_BOOKING
+Resort Hotel,1,110,2023,July,27,6,1,2,1,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,124.37,0,1,Canceled,2023-06-27,0,3,1,DUPLICATE_BOOKING
+City Hotel,0,118,2024,September,38,19,0,1,1,0,0,BB,GBR,Groups,TA/TO,0,0,0,A,A,0,No Deposit,1,0,35,Transient,127.38,0,2,Check-Out,2024-09-20,0,1,1,DUPLICATE_BOOKING
+City Hotel,0,42,2025,August,31,2,0,5,2,2,0,BB,DEU,Direct,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,130.38,0,0,Check-Out,2025-08-07,0,5,4,DUPLICATE_BOOKING
+City Hotel,1,34,2025,January,2,6,0,1,1,0,0,BB,PRT,Online TA,TA/TO,0,0,0,E,E,1,No Deposit,240,0,69,Transient,143.64,0,1,Canceled,2024-12-03,0,1,1,DUPLICATE_BOOKING
+City Hotel,0,93,2023,December,51,19,1,2,1,0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient-Party,79.97,0,1,Check-Out,2023-12-22,0,3,1,DUPLICATE_BOOKING
+City Hotel,0,7,2023,June,23,11,0,2,2,0,0,BB,BEL,Corporate,Corporate,0,0,0,A,A,0,No Deposit,0,153,0,Transient,82.21,0,0,Check-Out,2023-06-13,0,2,2,DUPLICATE_BOOKING
+City Hotel,1,133,2024,July,30,22,0,5,1,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,162.18,0,0,No-Show,2024-07-22,0,5,1,DUPLICATE_BOOKING
+City Hotel,0,6,2025,May,19,7,0,7,3,1,0,BB,PRT,Corporate,Corporate,0,0,0,C,C,2,No Deposit,0,45,0,Transient-Party,79.34,0,0,Check-Out,2025-05-14,0,7,4,DUPLICATE_BOOKING
+City Hotel,0,135,2023,July,29,22,2,3,2,0,0,HB,PRT,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,240,0,0,Transient,169.06,0,0,Check-Out,2023-07-27,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,0,102,2024,October,44,31,1,2,2,0,0,HB,USA,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,7,0,0,Transient-Party,153.39,0,0,Check-Out,2024-11-03,0,3,2,DUPLICATE_BOOKING
+Resort Hotel,1,335,2025,December,50,13,2,3,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,80.26,0,0,Canceled,2025-10-30,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,1,374,2024,April,15,8,0,5,2,0,0,HB,PRT,Groups,TA/TO,0,0,0,A,A,0,Non Refund,1,0,0,Transient-Party,95.92,0,0,Canceled,2024-02-25,0,5,2,DUPLICATE_BOOKING
+Resort Hotel,0,93,2024,January,1,3,1,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,1,0,0,Transient,110.93,0,1,Check-Out,2024-01-04,0,1,2,DUPLICATE_BOOKING
+City Hotel,0,102,2025,November,48,24,1,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,Refundable,14,0,0,Transient,92.64,0,2,Check-Out,2025-11-25,0,1,2,DUPLICATE_BOOKING
+Resort Hotel,1,297,2024,February,5,1,1,5,2,2,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,Non Refund,1,0,0,Transient-Party,25.0,0,2,Canceled,2024-01-10,0,6,4,DUPLICATE_BOOKING
+City Hotel,0,16,2024,September,38,20,2,2,2,0,0,BB,ESP,Corporate,Corporate,0,0,0,A,A,1,No Deposit,0,40,21,Transient-Party,91.25,0,1,Check-Out,2024-09-24,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,140,2024,July,31,31,0,2,2,0,0,BB,BRA,Online TA,TA/TO,0,0,0,D,D,1,No Deposit,9,0,0,Group,149.98,0,1,Check-Out,2024-08-02,0,2,2,DUPLICATE_BOOKING
+City Hotel,0,65,2023,April,16,23,1,5,1,0,0,BB,ITA,Online TA,TA/TO,0,0,0,E,E,0,No Deposit,6,0,0,Group,105.56,0,0,Check-Out,2023-04-29,0,6,1,DUPLICATE_BOOKING
+City Hotel,0,112,2024,November,45,6,2,4,1,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,94.52,0,0,Check-Out,2024-11-12,0,6,1,DUPLICATE_BOOKING
+City Hotel,0,32,2023,August,35,29,2,2,2,0,0,HB,IRL,Online TA,TA/TO,1,0,1,A,A,0,No Deposit,9,0,0,Transient,110.72,0,2,Check-Out,2023-09-02,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,2,2024,May,21,26,0,2,2,0,0,BB,BRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient-Party,135.55,0,1,Check-Out,2024-05-28,0,2,2,DUPLICATE_BOOKING
+Resort Hotel,0,77,2023,July,29,18,0,3,2,2,0,BB,PRT,Online TA,TA/TO,0,0,0,B,A,0,Refundable,9,0,0,Transient,137.55,0,0,Check-Out,2023-07-21,0,3,4,DUPLICATE_BOOKING
+City Hotel,0,153,2024,February,8,21,2,2,2,0,0,BB,GBR,Offline TA/TO,TA/TO,0,0,0,G,G,0,No Deposit,6,0,0,Transient,110.39,0,0,Check-Out,2024-02-25,0,4,2,DUPLICATE_BOOKING
+City Hotel,0,112,2024,August,31,1,2,4,2,0,0,BB,BRA,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,6,0,0,Transient,175.12,0,1,Check-Out,2024-08-07,0,6,2,DUPLICATE_BOOKING
+Resort Hotel,0,29,2025,January,4,21,0,4,2,1,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,6,0,0,Transient,25.0,1,1,Check-Out,2025-01-25,0,4,3,DUPLICATE_BOOKING
+City Hotel,0,15,2025,January,1,2,0,2,2,0,0,BB,PRT,Direct,Direct,0,0,0,D,E,0,No Deposit,0,0,0,Transient-Party,120.25,0,0,Check-Out,2025-01-04,0,2,2,DUPLICATE_BOOKING
+Resort Hotel,0,38,2024,May,19,7,2,2,1,0,0,BB,ESP,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,103.33,0,1,Check-Out,2024-05-11,0,4,1,DUPLICATE_BOOKING
+City Hotel,0,137,2025,December,1,29,1,2,2,0,0,BB,ITA,Groups,TA/TO,0,0,0,A,A,1,No Deposit,14,0,0,Transient,78.75,0,1,Check-Out,2026-01-01,0,3,2,DUPLICATE_BOOKING
+City Hotel,0,57,2024,July,28,12,0,0,1,0,0,BB,DEU,Direct,Direct,0,0,0,D,D,0,No Deposit,0,0,0,Transient,161.78,0,2,Check-Out,2024-07-14,0,0,1,ZERO_NIGHT_STAY
+Resort Hotel,0,34,2023,May,19,11,0,0,2,0,0,BB,GBR,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,6,0,0,Transient,174.96,0,0,Check-Out,2023-05-14,0,0,2,ZERO_NIGHT_STAY
+City Hotel,1,28,2025,August,33,11,0,0,1,0,0,BB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient-Party,136.56,0,2,No-Show,2025-08-11,0,0,1,ZERO_NIGHT_STAY
+Resort Hotel,0,74,2023,March,11,16,0,0,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,87.27,0,2,Check-Out,2023-03-18,0,0,2,ZERO_NIGHT_STAY
+Resort Hotel,0,89,2025,August,33,13,0,0,2,0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Contract,117.41,1,0,Check-Out,2025-08-20,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,71,2025,August,34,21,0,0,2,0,0,HB,GBR,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,9,0,0,Transient,126.54,0,2,Check-Out,2025-08-24,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,4,2024,August,34,19,0,0,2,0,0,BB,FRA,Corporate,Corporate,0,0,0,A,A,0,No Deposit,0,153,0,Transient,105.95,0,2,Check-Out,2024-08-26,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,22,2024,November,46,16,0,0,2,0,0,BB,FRA,Corporate,Corporate,0,0,0,D,D,0,No Deposit,0,219,0,Transient,47.69,0,2,Check-Out,2024-11-17,0,0,2,ZERO_NIGHT_STAY
+Resort Hotel,0,30,2024,December,1,31,0,0,2,0,0,FB,DEU,Online TA,TA/TO,0,4,0,A,A,1,No Deposit,14,0,0,Transient,83.73,0,0,Check-Out,2025-01-05,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,73,2024,February,5,2,0,0,2,0,0,SC,FRA,Offline TA/TO,TA/TO,0,3,0,D,F,0,No Deposit,14,0,0,Transient,136.96,0,0,Check-Out,2024-02-06,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,91,2024,May,20,17,0,0,1,0,0,BB,PRT,Direct,Direct,0,0,0,A,A,0,No Deposit,0,0,0,Transient,82.47,0,0,Check-Out,2024-05-19,0,0,1,ZERO_NIGHT_STAY
+City Hotel,0,113,2024,October,40,5,0,0,1,0,0,BB,ESP,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,82.74,0,1,Check-Out,2024-10-06,0,0,1,ZERO_NIGHT_STAY
+City Hotel,0,87,2024,June,23,5,0,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,147.19,0,1,Check-Out,2024-06-06,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,24,2024,April,15,12,0,0,2,0,0,HB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient-Party,143.64,0,0,Check-Out,2024-04-13,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,42,2023,November,47,26,0,0,1,0,0,BB,FRA,Online TA,TA/TO,0,0,0,D,A,1,No Deposit,1,0,0,Transient,144.55,0,1,Check-Out,2023-11-30,0,0,1,ZERO_NIGHT_STAY
+City Hotel,0,52,2025,April,15,7,0,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,D,D,0,No Deposit,14,0,0,Transient,91.65,0,0,Check-Out,2025-04-09,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,239,2023,December,51,21,0,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,3,No Deposit,7,0,0,Transient,117.13,0,2,Check-Out,2023-12-29,0,0,2,ZERO_NIGHT_STAY
+City Hotel,1,402,2024,December,50,12,0,0,1,0,0,BB,GBR,Groups,TA/TO,0,0,0,D,D,1,Non Refund,9,0,65,Transient,96.58,0,0,Canceled,2024-11-01,0,0,1,ZERO_NIGHT_STAY
+Resort Hotel,0,6,2025,March,12,20,0,0,3,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,62.76,0,0,Check-Out,2025-03-24,0,0,3,ZERO_NIGHT_STAY
+Resort Hotel,0,31,2024,May,18,2,0,0,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,B,B,0,No Deposit,240,0,0,Transient,68.81,0,1,Check-Out,2024-05-04,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,169,2023,September,36,10,0,0,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,7,0,0,Transient,128.47,0,0,Check-Out,2023-09-11,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,114,2024,October,41,12,0,0,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,2,No Deposit,1,0,0,Transient,108.04,0,0,Check-Out,2024-10-15,0,0,2,ZERO_NIGHT_STAY
+Resort Hotel,0,25,2024,February,6,9,0,0,2,0,0,SC,DEU,Groups,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,25.0,0,0,Check-Out,2024-02-15,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,87,2024,July,27,2,0,0,2,0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,240,0,0,Transient-Party,164.75,0,0,Check-Out,2024-07-08,0,0,2,ZERO_NIGHT_STAY
+City Hotel,1,127,2023,August,31,3,0,0,2,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,D,D,0,No Deposit,1,0,0,Transient,140.79,0,0,Canceled,2023-07-02,0,0,2,ZERO_NIGHT_STAY
+Resort Hotel,0,113,2023,July,31,31,0,0,1,0,0,BB,BEL,Offline TA/TO,TA/TO,0,2,0,A,A,0,No Deposit,7,0,0,Transient,115.55,0,2,Check-Out,2023-08-01,0,0,1,ZERO_NIGHT_STAY
+City Hotel,1,162,2024,April,15,12,0,0,2,0,0,BB,DEU,Groups,TA/TO,0,0,0,C,A,0,No Deposit,240,0,0,Transient,128.92,0,2,Canceled,2024-03-16,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,0,2025,July,29,14,0,0,2,0,0,BB,PRT,Corporate,Corporate,0,0,0,D,D,0,No Deposit,0,45,0,Transient,172.02,0,1,Check-Out,2025-07-21,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,7,2024,November,48,27,0,0,2,0,0,BB,ESP,Corporate,Corporate,1,0,6,A,A,0,No Deposit,0,45,0,Transient-Party,81.81,0,0,Check-Out,2024-12-04,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,165,2023,March,10,12,0,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient-Party,60.1,0,1,Check-Out,2023-03-17,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,28,2023,August,35,28,0,0,2,0,0,HB,FRA,Corporate,Corporate,0,0,0,A,A,0,No Deposit,0,219,0,Transient,128.16,0,1,Check-Out,2023-09-03,0,0,2,ZERO_NIGHT_STAY
+Resort Hotel,0,183,2024,April,14,4,0,0,1,0,0,BB,GBR,Groups,TA/TO,1,0,3,D,D,0,No Deposit,6,0,0,Transient,93.95,0,0,Check-Out,2024-04-06,0,0,1,ZERO_NIGHT_STAY
+Resort Hotel,0,4,2024,March,13,27,0,0,2,0,0,BB,PRT,Corporate,Corporate,0,0,0,A,A,1,No Deposit,0,153,0,Group,57.93,0,0,Check-Out,2024-03-29,0,0,2,ZERO_NIGHT_STAY
+City Hotel,1,140,2024,July,27,5,0,0,2,0,0,BB,DEU,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,240,0,0,Transient,127.8,0,0,Canceled,2024-06-19,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,46,2025,January,4,25,0,0,2,0,0,BB,GBR,Groups,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Transient,67.02,0,2,Check-Out,2025-01-29,0,0,2,ZERO_NIGHT_STAY
+City Hotel,1,49,2023,August,32,11,0,0,3,1,0,BB,GBR,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,130.22,0,0,Canceled,2023-07-14,0,0,4,ZERO_NIGHT_STAY
+City Hotel,1,21,2024,June,23,7,0,0,2,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,111.38,0,3,Canceled,2024-06-01,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,301,2023,November,47,20,0,0,2,0,0,BB,GBR,Offline TA/TO,TA/TO,0,0,0,E,E,0,No Deposit,1,0,0,Transient,139.19,0,1,Check-Out,2023-11-23,0,0,2,ZERO_NIGHT_STAY
+Resort Hotel,0,172,2024,February,5,1,0,0,1,0,0,BB,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,102.64,0,0,Check-Out,2024-02-02,0,0,1,ZERO_NIGHT_STAY
+Resort Hotel,0,15,2024,July,28,8,0,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,148.42,0,3,Check-Out,2024-07-11,0,0,2,ZERO_NIGHT_STAY
+City Hotel,1,54,2024,June,25,21,0,0,3,1,0,BB,PRT,Online TA,TA/TO,0,0,0,D,D,3,Refundable,6,0,0,Transient,177.37,0,1,Canceled,2024-05-24,0,0,4,ZERO_NIGHT_STAY
+Resort Hotel,0,7,2024,July,30,22,0,0,2,1,0,BB,BRA,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,1,0,0,Transient,139.2,0,2,Check-Out,2024-07-25,0,0,3,ZERO_NIGHT_STAY
+City Hotel,0,4,2024,April,15,13,0,0,3,0,0,BB,IRL,Corporate,Corporate,0,0,0,D,D,0,No Deposit,0,153,0,Transient-Party,108.66,0,1,Check-Out,2024-04-16,0,0,3,ZERO_NIGHT_STAY
+City Hotel,0,20,2025,March,11,12,0,0,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,1,No Deposit,7,0,0,Transient-Party,97.2,0,1,Check-Out,2025-03-16,0,0,2,ZERO_NIGHT_STAY
+City Hotel,0,110,2023,January,2,9,0,0,3,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,88.68,0,0,Check-Out,2023-01-14,0,0,3,ZERO_NIGHT_STAY
+City Hotel,0,143,2024,August,32,9,0,2,0,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,133.49,0,0,Check-Out,2024-08-11,0,2,0,ZERO_GUEST_BOOKING
+City Hotel,0,7,2024,September,39,28,0,5,0,0,0,BB,DEU,Corporate,Corporate,0,0,0,A,A,0,No Deposit,0,219,0,Transient,99.33,0,2,Check-Out,2024-10-03,0,5,0,ZERO_GUEST_BOOKING
+City Hotel,0,111,2024,June,26,28,0,2,0,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,3,No Deposit,7,0,0,Transient,79.21,0,0,Check-Out,2024-06-30,0,2,0,ZERO_GUEST_BOOKING
+City Hotel,1,328,2025,August,35,25,0,1,0,0,0,BB,DEU,Groups,TA/TO,0,0,0,A,A,0,Non Refund,9,0,0,Transient,106.26,0,0,Canceled,2025-07-14,0,1,0,ZERO_GUEST_BOOKING
+City Hotel,0,39,2023,July,29,21,0,1,0,0,0,HB,PRT,Groups,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,83.92,0,1,Check-Out,2023-07-22,0,1,0,ZERO_GUEST_BOOKING
+City Hotel,0,33,2023,January,4,29,1,2,0,0,0,BB,PRT,Offline TA/TO,TA/TO,0,0,0,A,A,0,Refundable,240,0,0,Transient,61.43,0,0,Check-Out,2023-02-01,0,3,0,ZERO_GUEST_BOOKING
+Resort Hotel,0,36,2024,December,51,20,1,5,0,0,0,BB,ITA,Online TA,TA/TO,0,0,0,C,C,2,No Deposit,7,0,0,Transient,97.28,1,2,Check-Out,2024-12-26,0,6,0,ZERO_GUEST_BOOKING
+City Hotel,1,18,2024,April,17,26,1,4,0,0,0,HB,PRT,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,7,0,0,Transient,135.17,0,2,Canceled,2024-03-16,0,5,0,ZERO_GUEST_BOOKING
+Resort Hotel,0,97,2024,June,24,13,0,2,0,0,0,BB,PRT,Online TA,TA/TO,0,0,0,F,F,0,No Deposit,6,0,0,Transient,122.41,0,0,Check-Out,2024-06-15,0,2,0,ZERO_GUEST_BOOKING
+Resort Hotel,0,63,2025,January,5,28,0,2,0,0,0,BB,ESP,Groups,TA/TO,1,0,4,G,A,0,Non Refund,7,0,0,Transient,120.67,0,0,Check-Out,2025-01-30,0,2,0,ZERO_GUEST_BOOKING
+Resort Hotel,0,62,2024,July,27,2,3,2,0,0,0,BB,ESP,Groups,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient-Party,98.89,0,0,Check-Out,2024-07-07,0,5,0,ZERO_GUEST_BOOKING
+City Hotel,0,93,2023,February,8,23,2,3,0,0,0,FB,PRT,Corporate,Corporate,0,0,0,A,A,0,No Deposit,0,219,0,Transient,76.45,0,1,Check-Out,2023-02-28,0,5,0,ZERO_GUEST_BOOKING
+City Hotel,1,165,2025,August,31,1,0,1,0,0,0,BB,GBR,Offline TA/TO,TA/TO,0,0,0,A,A,0,Non Refund,6,0,0,Transient,122.41,0,0,Canceled,2025-07-19,0,1,0,ZERO_GUEST_BOOKING
+City Hotel,0,30,2025,May,22,27,2,3,0,0,0,SC,FRA,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,135.38,0,0,Check-Out,2025-06-01,0,5,0,ZERO_GUEST_BOOKING
+Resort Hotel,0,64,2025,June,25,19,1,2,0,0,0,BB,IRL,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,240,0,0,Transient,99.43,1,2,Check-Out,2025-06-22,0,3,0,ZERO_GUEST_BOOKING
+City Hotel,0,266,2024,September,39,27,2,1,2,0,0,BB,GBR,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,9,0,0,Transient,-12.5,0,2,Check-Out,2024-09-30,0,3,2,NEGATIVE_ADR
+City Hotel,0,77,2025,October,41,10,0,1,1,0,0,BB,FRA,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,-12.5,0,1,Check-Out,2025-10-11,0,1,1,NEGATIVE_ADR
+Resort Hotel,0,1,2025,December,50,11,2,7,2,0,0,SC,GBR,Online TA,TA/TO,0,0,0,E,E,0,No Deposit,6,0,0,Transient,5400.0,0,0,Check-Out,2025-12-20,0,9,2,EXTREME_ADR_OUTLIER
+Resort Hotel,0,177,2024,July,31,30,2,4,2,0,0,BB,BEL,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,7,0,0,Contract,5400.0,0,0,Check-Out,2024-08-05,0,6,2,EXTREME_ADR_OUTLIER
+City Hotel,0,37,2024,October,43,23,0,1,2,0,0,BB,ESP,Offline TA/TO,TA/TO,0,0,0,A,A,0,No Deposit,6,0,0,Transient,-12.5,0,2,Check-Out,2024-10-24,0,1,2,NEGATIVE_ADR
+City Hotel,0,71,2025,July,29,14,0,4,2,0,0,BB,PRT,Online TA,TA/TO,0,0,0,A,A,0,No Deposit,1,0,0,Transient,-12.5,0,1,Check-Out,2025-07-18,0,4,2,NEGATIVE_ADR
+City Hotel,1,425,2024,October,41,7,1,1,2,0,0,BB,ITA,Groups,TA/TO,0,0,0,A,A,0,No Deposit,14,0,0,Transient,5400.0,0,1,Canceled,2024-09-01,0,2,2,EXTREME_ADR_OUTLIER
+Resort Hotel,0,293,2024,May,21,21,1,7,2,0,0,BB,PRT,Groups,TA/TO,0,0,0,G,G,3,No Deposit,240,0,0,Transient,-12.5,0,0,Check-Out,2024-05-29,0,8,2,NEGATIVE_ADR

@@ -1,0 +1,14 @@
+country_key,country_code,is_missing_country,region_group
+1,BEL,0,Western & Northern Europe
+2,BRA,0,Americas
+3,CHE,0,Western & Northern Europe
+4,DEU,0,Western & Northern Europe
+5,ESP,0,Southern Europe
+6,FRA,0,Western & Northern Europe
+7,GBR,0,Western & Northern Europe
+8,IRL,0,Western & Northern Europe
+9,ITA,0,Southern Europe
+10,NLD,0,Western & Northern Europe
+11,PRT,0,Southern Europe
+12,UNK,1,Unknown
+13,USA,0,Americas

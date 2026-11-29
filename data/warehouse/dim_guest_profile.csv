@@ -1,0 +1,9 @@
+guest_profile_key,customer_type,is_repeated_guest,guest_loyalty_tier
+1,Contract,0,First-Time Guest
+2,Contract,1,Repeat Guest
+3,Group,0,First-Time Guest
+4,Group,1,Repeat Guest
+5,Transient,0,First-Time Guest
+6,Transient,1,Repeat Guest
+7,Transient-Party,0,First-Time Guest
+8,Transient-Party,1,Repeat Guest

@@ -1,0 +1,68 @@
+// =============================================================================
+// dax_measures.dax
+// Project 20: Hotel Booking and Cancellation Analysis
+// Import Star Schema tables from data/warehouse/*.csv or Oracle Reporting Views
+// =============================================================================
+
+Total Bookings =
+COUNTROWS ( FACT_BOOKINGS )
+
+Cancelled Bookings =
+CALCULATE (
+    COUNTROWS ( FACT_BOOKINGS ),
+    FACT_BOOKINGS[is_canceled] = 1
+)
+
+Realized Bookings =
+[Total Bookings] - [Cancelled Bookings]
+
+Cancellation Rate % =
+DIVIDE ( [Cancelled Bookings], [Total Bookings], 0 )
+
+Average Lead Time (Days) =
+AVERAGE ( FACT_BOOKINGS[lead_time] )
+
+Cancelled Avg Lead Time =
+CALCULATE (
+    AVERAGE ( FACT_BOOKINGS[lead_time] ),
+    FACT_BOOKINGS[is_canceled] = 1
+)
+
+Average Daily Rate (ADR) =
+AVERAGE ( FACT_BOOKINGS[adr] )
+
+Potential Revenue =
+SUM ( FACT_BOOKINGS[expected_revenue] )
+
+Revenue Lost to Cancellations =
+SUM ( FACT_BOOKINGS[lost_revenue] )
+
+Realized Revenue =
+SUM ( FACT_BOOKINGS[realized_revenue] )
+
+Revenue Realization Rate % =
+DIVIDE ( [Realized Revenue], [Potential Revenue], 0 )
+
+Room Upgrade Rate % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( FACT_BOOKINGS ), FACT_BOOKINGS[room_type_changed] = 1 ),
+    [Total Bookings],
+    0
+)
+
+High Risk Bookings =
+CALCULATE (
+    COUNTROWS ( FACT_BOOKINGS ),
+    FACT_BOOKINGS[risk_tier] = "High"
+)
+
+High Risk Cancellation Rate % =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( FACT_BOOKINGS ),
+        FACT_BOOKINGS[risk_tier] = "High",
+        FACT_BOOKINGS[is_canceled] = 1
+    ),
+    [High Risk Bookings],
+    0
+)
