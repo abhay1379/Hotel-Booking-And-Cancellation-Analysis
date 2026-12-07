@@ -1,7 +1,8 @@
-# Hotel Booking and Cancellation Analysis (Project #20)
+# Hotel Booking and Cancellation Analysis
 
 **Domain:** Travel, Transport & Food  
-**Core Stack:** Python (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`) · Oracle SQL (Star Schema DDL, ETL, Window Functions, Views) · Power BI (Star Schema + DAX) · Interactive HTML Dashboard
+**Core Stack:** Python (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`) · Oracle SQL (Star Schema DDL, ETL, Window Functions, Views) · Power BI (Star Schema + DAX) · Interactive HTML Dashboard  
+**Live Interactive Dashboard:** https://abhay1379.github.io/Hotel-Booking-And-Cancellation-Analysis/dashboard/
 
 ---
 

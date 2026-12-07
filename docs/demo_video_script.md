@@ -3,7 +3,7 @@
 Use this structured script when recording your project walkthrough video (`demo_video`):
 
 1. **0:00 – 0:30 | Problem Statement & Business Context**
-   - Introduce Project #20: *Hotel Booking and Cancellation Analysis*.
+   - Introduce *Hotel Booking and Cancellation Analysis*.
    - Explain why cancellations matter (lost ADR revenue, inventory forecasting errors) and show the KPI definitions in `docs/problem_statement_and_kpis.md`.
 2. **0:30 – 1:15 | Data Pipeline & Quality Checks (Python)**
    - Show raw dataset ingestion and the automated data-quality checks (`src/clean_and_transform.py`).
