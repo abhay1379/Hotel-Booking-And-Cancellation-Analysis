@@ -185,7 +185,7 @@ def generate_html_dashboard(clean_df: pd.DataFrame, metrics: dict, out_path: Pat
   <div class="header">
     <div>
       <h1>Hotel Booking &amp; Cancellation Analysis</h1>
-      <p>Project #20 Companion Dashboard | Star-Schema Verified Metrics ({metrics['kpis']['total_bookings']:,} Valid Bookings)</p>
+      <p>Companion Dashboard | Star-Schema Verified Metrics ({metrics['kpis']['total_bookings']:,} Valid Bookings)</p>
     </div>
   </div>
 
